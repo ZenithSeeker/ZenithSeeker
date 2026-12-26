@@ -1,11 +1,5 @@
 ### Hello, I'm Samuel 
-
-Aeronautical (Space) engineering student at the University of Sydney, and electrical/embedded lead
-on the [Sydney Interplanetary Rover Initiative](https://github.com/Sydney-Interplanetary-Rover-Initiative).
-
-I write code to answer questions I have, and to get hardware moving: Analysis scripts, simulations, and firmware for motor controllers and CAN buses. 
-
-**Projects**
+**Academic Projects**
 
 | | |
 |---|---|
@@ -18,4 +12,4 @@ I write code to answer questions I have, and to get hardware moving: Analysis sc
 **Tools I use**: Python (NumPy/SciPy/Matplotlib), C/C++ on Teensy and Arduino, ROS2, CAN/CAN FD,
 MATLAB/Simulink, KiCad, SolidWorks, OpenFOAM, Linux
 
-**Elsewhere**: [LinkedIn](https://linkedin.com/in/samuel-pitchforth) · samuel-job@pitchforth.com
+**Personal Projects**
